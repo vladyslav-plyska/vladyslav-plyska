@@ -4,7 +4,7 @@
 
 I build backends for fintech, trading, real estate and analytics products, mostly microservices and event-driven systems. Full-stack with React when a feature needs it.
 
-🌐 **Portfolio:** [vladpliska.github.io](https://vladpliska.github.io) (scroll and follow one request through the systems I've built)
+🌐 **Portfolio:** [vladyslav-plyska.github.io](https://vladyslav-plyska.github.io) (scroll and follow one request through the systems I've built)
 💼 **LinkedIn:** [linkedin.com/in/vlad-plyska](https://www.linkedin.com/in/vlad-plyska)
 
 #### A few results
